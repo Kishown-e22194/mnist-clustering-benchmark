@@ -1,0 +1,19 @@
+{
+    "highest_accuracy": {
+        "feature_type": "hog_324",
+        "validation_accuracy_percent": 92.7,
+        "model_path": "F:\\EE5130\\models\\minibatch_kmeans\\mbk07\\hog_324.joblib"
+    },
+    "highest_macro_f1": {
+        "feature_type": "hog_324",
+        "macro_f1": 0.9267014719027102
+    },
+    "fastest_clustering": {
+        "feature_type": "hog_pca_50",
+        "training_time_seconds": 2.43629719999808
+    },
+    "fastest_pipeline": {
+        "feature_type": "pixel_pca_50",
+        "total_fitting_time_seconds": 4.5380403000017395
+    }
+}

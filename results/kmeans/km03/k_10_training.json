@@ -1,0 +1,220 @@
+{
+    "experiment": "KM-03-K-10",
+    "training_samples": 50000,
+    "pca_components": 50,
+    "n_clusters": 10,
+    "training_time_seconds": 0.960635800000091,
+    "iterations": 64,
+    "inertia": 1501256.0,
+    "mapped_training_accuracy": 0.57676,
+    "mapped_classes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+    ],
+    "clusters_per_digit": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+    ],
+    "cluster_details": [
+        {
+            "cluster_id": 0,
+            "samples": 4523,
+            "mapped_digit": 4,
+            "purity": 0.4065885474242759,
+            "digit_distribution": [
+                75,
+                3,
+                193,
+                51,
+                1839,
+                160,
+                486,
+                431,
+                127,
+                1158
+            ]
+        },
+        {
+            "cluster_id": 1,
+            "samples": 6117,
+            "mapped_digit": 9,
+            "purity": 0.33987248651299656,
+            "digit_distribution": [
+                13,
+                9,
+                35,
+                138,
+                1358,
+                253,
+                1,
+                2061,
+                170,
+                2079
+            ]
+        },
+        {
+            "cluster_id": 2,
+            "samples": 4661,
+            "mapped_digit": 1,
+            "purity": 0.6704569834799399,
+            "digit_distribution": [
+                0,
+                3125,
+                261,
+                338,
+                85,
+                109,
+                209,
+                185,
+                231,
+                118
+            ]
+        },
+        {
+            "cluster_id": 3,
+            "samples": 6330,
+            "mapped_digit": 3,
+            "purity": 0.5048973143759874,
+            "digit_distribution": [
+                208,
+                5,
+                308,
+                3196,
+                0,
+                1449,
+                26,
+                3,
+                1057,
+                78
+            ]
+        },
+        {
+            "cluster_id": 4,
+            "samples": 4114,
+            "mapped_digit": 0,
+            "purity": 0.9426349052017501,
+            "digit_distribution": [
+                3878,
+                0,
+                49,
+                24,
+                4,
+                52,
+                56,
+                9,
+                21,
+                21
+            ]
+        },
+        {
+            "cluster_id": 5,
+            "samples": 4361,
+            "mapped_digit": 1,
+            "purity": 0.5620270580142169,
+            "digit_distribution": [
+                23,
+                2451,
+                313,
+                75,
+                180,
+                571,
+                158,
+                188,
+                339,
+                63
+            ]
+        },
+        {
+            "cluster_id": 6,
+            "samples": 3876,
+            "mapped_digit": 2,
+            "purity": 0.9019607843137255,
+            "digit_distribution": [
+                36,
+                5,
+                3496,
+                168,
+                14,
+                17,
+                72,
+                28,
+                35,
+                5
+            ]
+        },
+        {
+            "cluster_id": 7,
+            "samples": 4509,
+            "mapped_digit": 6,
+            "purity": 0.847859835883788,
+            "digit_distribution": [
+                194,
+                10,
+                140,
+                51,
+                111,
+                122,
+                3823,
+                2,
+                51,
+                5
+            ]
+        },
+        {
+            "cluster_id": 8,
+            "samples": 5572,
+            "mapped_digit": 7,
+            "purity": 0.41511127063890885,
+            "digit_distribution": [
+                24,
+                4,
+                48,
+                30,
+                1268,
+                283,
+                1,
+                2313,
+                207,
+                1394
+            ]
+        },
+        {
+            "cluster_id": 9,
+            "samples": 5937,
+            "mapped_digit": 8,
+            "purity": 0.4443321542866768,
+            "digit_distribution": [
+                485,
+                6,
+                122,
+                1038,
+                9,
+                1502,
+                100,
+                1,
+                2638,
+                36
+            ]
+        }
+    ],
+    "random_seed": 42,
+    "n_init": 10,
+    "max_iter": 300,
+    "tolerance": 0.0001,
+    "reused_model": true
+}

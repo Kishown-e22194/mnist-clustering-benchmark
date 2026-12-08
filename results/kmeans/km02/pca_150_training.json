@@ -1,0 +1,30 @@
+{
+    "experiment": "KM-02-PCA-150",
+    "training_samples": 50000,
+    "original_features": 784,
+    "pca_components": 150,
+    "dimension_reduction_percent": 80.86734693877551,
+    "explained_variance": 0.948014497756958,
+    "pca_time_seconds": 1.1198727000000872,
+    "training_time_seconds": 4.080340200000137,
+    "total_time_seconds": 5.200212900000224,
+    "n_clusters": 10,
+    "iterations": 47,
+    "inertia": 1825657.875,
+    "mapped_training_accuracy": 0.57748,
+    "mapped_classes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+    ],
+    "random_seed": 42,
+    "n_init": 10,
+    "max_iter": 300,
+    "tolerance": 0.0001
+}

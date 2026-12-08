@@ -1,0 +1,27 @@
+{
+    "experiment": "MBK-10",
+    "test_accuracy_percent": 92.82000000000001,
+    "number_of_figures": 15,
+    "figure_resolution_dpi": 300,
+    "tsne_samples": 5000,
+    "random_seed": 42,
+    "figures": [
+        "01_confusion_matrix.png",
+        "02_normalized_confusion_matrix.png",
+        "03_accuracy_comparison.png",
+        "04_classification_metrics.png",
+        "05_pca_visualization.png",
+        "06_tsne_visualization.png",
+        "07_cluster_representatives.png",
+        "08_misclassified_images.png",
+        "09_cluster_sizes.png",
+        "10_cluster_purity.png",
+        "11_computational_breakdown.png",
+        "12_latency_distribution.png",
+        "13_experimental_development.png",
+        "14_cluster_digit_distribution.png",
+        "15_accuracy_time_pareto.png"
+    ],
+    "model_retrained": false,
+    "test_dataset_used_for_visualization_only": true
+}

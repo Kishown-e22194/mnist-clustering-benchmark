@@ -1,0 +1,27 @@
+{
+    "highest_accuracy": {
+        "batch_size": 128,
+        "validation_accuracy_percent": 85.9,
+        "model_path": "F:\\EE5130\\models\\minibatch_kmeans\\mbk04\\batch_128.joblib"
+    },
+    "highest_macro_f1": {
+        "batch_size": 128,
+        "macro_f1": 0.8569411016459816
+    },
+    "highest_ari": {
+        "batch_size": 256,
+        "ari": 0.14678695495929384
+    },
+    "highest_nmi": {
+        "batch_size": 128,
+        "nmi": 0.5373791711015072
+    },
+    "lowest_training_inertia": {
+        "batch_size": 4096,
+        "training_inertia": 976362.6875
+    },
+    "fastest_model": {
+        "batch_size": 512,
+        "training_time_seconds": 0.6617280999998911
+    }
+}

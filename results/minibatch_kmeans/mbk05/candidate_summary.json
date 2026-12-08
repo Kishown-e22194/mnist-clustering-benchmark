@@ -1,0 +1,11 @@
+{
+    "highest_mean_accuracy_method": "k-means++",
+    "most_stable_method": "k-means++",
+    "fastest_mean_fitting_method": "k-means++",
+    "best_individual_model": {
+        "initialization": "random",
+        "random_seed": 42,
+        "validation_accuracy_percent": 86.07000000000001,
+        "model_path": "F:\\EE5130\\models\\minibatch_kmeans\\mbk05\\random_seed_42.joblib"
+    }
+}

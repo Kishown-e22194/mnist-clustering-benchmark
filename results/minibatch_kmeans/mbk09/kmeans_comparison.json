@@ -1,0 +1,122 @@
+[
+    {
+        "metric": "training_accuracy_percent",
+        "kmeans": 93.572,
+        "minibatch_kmeans": 92.67,
+        "difference_mbk_minus_km": -0.902000000000001
+    },
+    {
+        "metric": "validation_accuracy_percent",
+        "kmeans": 93.75,
+        "minibatch_kmeans": 93.08,
+        "difference_mbk_minus_km": -0.6700000000000017
+    },
+    {
+        "metric": "test_accuracy_percent",
+        "kmeans": 93.39,
+        "minibatch_kmeans": 92.82000000000001,
+        "difference_mbk_minus_km": -0.5699999999999932
+    },
+    {
+        "metric": "macro_precision",
+        "kmeans": 0.934446,
+        "minibatch_kmeans": 0.9293942559065986,
+        "difference_mbk_minus_km": -0.005051744093401367
+    },
+    {
+        "metric": "macro_recall",
+        "kmeans": 0.933396,
+        "minibatch_kmeans": 0.9273652606564966,
+        "difference_mbk_minus_km": -0.0060307393435034
+    },
+    {
+        "metric": "macro_f1",
+        "kmeans": 0.933549,
+        "minibatch_kmeans": 0.9277527889041218,
+        "difference_mbk_minus_km": -0.005796211095878134
+    },
+    {
+        "metric": "weighted_f1",
+        "kmeans": 0.934054,
+        "minibatch_kmeans": 0.9282451776291327,
+        "difference_mbk_minus_km": -0.005808822370867328
+    },
+    {
+        "metric": "silhouette",
+        "kmeans": 0.046943,
+        "minibatch_kmeans": 0.04466216266155243,
+        "difference_mbk_minus_km": -0.0022808373384475694
+    },
+    {
+        "metric": "davies_bouldin",
+        "kmeans": 2.848158,
+        "minibatch_kmeans": 2.868704483427639,
+        "difference_mbk_minus_km": 0.020546483427638762
+    },
+    {
+        "metric": "calinski_harabasz",
+        "kmeans": 115.361792,
+        "minibatch_kmeans": 113.32897003908994,
+        "difference_mbk_minus_km": -2.0328219609100557
+    },
+    {
+        "metric": "ari",
+        "kmeans": 0.153175,
+        "minibatch_kmeans": 0.16709794643328713,
+        "difference_mbk_minus_km": 0.01392294643328712
+    },
+    {
+        "metric": "nmi",
+        "kmeans": 0.590204,
+        "minibatch_kmeans": 0.5919252122220302,
+        "difference_mbk_minus_km": 0.001721212222030255
+    },
+    {
+        "metric": "training_inertia",
+        "kmeans": 94273.15625,
+        "minibatch_kmeans": 95014.6484375,
+        "difference_mbk_minus_km": 741.4921875
+    },
+    {
+        "metric": "test_inertia",
+        "kmeans": 18834.001953,
+        "minibatch_kmeans": 19016.91796875,
+        "difference_mbk_minus_km": 182.91601575000095
+    },
+    {
+        "metric": "training_time_seconds",
+        "kmeans": 7.108558,
+        "minibatch_kmeans": 37.74496499999805,
+        "difference_mbk_minus_km": 30.636406999998044
+    },
+    {
+        "metric": "total_fitting_time_seconds",
+        "kmeans": 16.955187,
+        "minibatch_kmeans": 44.47187159999521,
+        "difference_mbk_minus_km": 27.516684599995212
+    },
+    {
+        "metric": "total_prediction_time_seconds",
+        "kmeans": 2.494753,
+        "minibatch_kmeans": 1.312911900000472,
+        "difference_mbk_minus_km": -1.1818410999995281
+    },
+    {
+        "metric": "correct_predictions",
+        "kmeans": 9339,
+        "minibatch_kmeans": 9282,
+        "difference_mbk_minus_km": -57
+    },
+    {
+        "metric": "incorrect_predictions",
+        "kmeans": 661,
+        "minibatch_kmeans": 718,
+        "difference_mbk_minus_km": 57
+    },
+    {
+        "metric": "model_file_size_bytes",
+        "kmeans": 376542,
+        "minibatch_kmeans": 387247,
+        "difference_mbk_minus_km": 10705
+    }
+]

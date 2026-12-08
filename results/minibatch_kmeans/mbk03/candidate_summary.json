@@ -1,0 +1,27 @@
+{
+    "highest_accuracy": {
+        "n_clusters": 100,
+        "validation_accuracy_percent": 85.61,
+        "model_path": "F:\\EE5130\\models\\minibatch_kmeans\\mbk03\\k_100.joblib"
+    },
+    "highest_macro_f1": {
+        "n_clusters": 100,
+        "macro_f1": 0.8528426303898868
+    },
+    "highest_ari": {
+        "n_clusters": 10,
+        "ari": 0.35238237812164125
+    },
+    "highest_nmi": {
+        "n_clusters": 60,
+        "nmi": 0.5496435067129343
+    },
+    "lowest_training_inertia": {
+        "n_clusters": 100,
+        "training_inertia": 977126.0
+    },
+    "fastest_model": {
+        "n_clusters": 30,
+        "training_time_seconds": 0.35911249999844586
+    }
+}

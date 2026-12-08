@@ -1,0 +1,451 @@
+{
+    "experiment": "MBK-02-PCA-150",
+    "features": 150,
+    "explained_variance_percent": 94.80145263671875,
+    "dimensionality_reduction_percent": 80.86734693877551,
+    "training_accuracy_percent": 51.054,
+    "validation_accuracy_percent": 51.160000000000004,
+    "macro_precision": 0.37418844940621154,
+    "macro_recall": 0.5028761698709899,
+    "macro_f1": 0.41720200263407586,
+    "weighted_f1": 0.4245398913754005,
+    "silhouette": 0.05188225209712982,
+    "davies_bouldin": 2.8415129956511898,
+    "calinski_harabasz": 380.2290769570529,
+    "ari": 0.31673170527080596,
+    "nmi": 0.45136736302165614,
+    "training_inertia": 1870058.0,
+    "validation_inertia": 371680.21875,
+    "pca_fitting_time_seconds": 1.283818700001575,
+    "training_time_seconds": 0.4927117000006547,
+    "total_fitting_time_seconds": 1.7765304000022297,
+    "pca_validation_time_seconds": 0.008711599999514874,
+    "inference_time_seconds": 0.001999000000068918,
+    "total_prediction_time_seconds": 0.010710599999583792,
+    "training_normalization_time_seconds": 0.07868840000082855,
+    "validation_normalization_time_seconds": 0.014946300001611235,
+    "epochs": 2,
+    "batch_steps": 92,
+    "mapped_classes": 7,
+    "mapped_digits": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+    ],
+    "clusters_per_digit": [
+        2,
+        2,
+        0,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0
+    ],
+    "occupied_training_clusters": 10,
+    "occupied_validation_clusters": 10,
+    "empty_training_clusters": [],
+    "training_feature_memory_mib": 28.6102294921875,
+    "centroid_memory_kib": 5.859375,
+    "model_file_size_bytes": 683344,
+    "correct_predictions": 5116,
+    "incorrect_predictions": 4884,
+    "class_recall": [
+        0.9321175278622087,
+        0.9902135231316725,
+        0.0,
+        0.6438356164383562,
+        0.7474332648870636,
+        0.33111849390919157,
+        0.8093306288032455,
+        0.5747126436781609,
+        0.0,
+        0.0
+    ],
+    "confusion_matrix": [
+        [
+            920,
+            5,
+            0,
+            14,
+            9,
+            24,
+            15,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            1113,
+            0,
+            0,
+            0,
+            9,
+            1,
+            1,
+            0,
+            0
+        ],
+        [
+            39,
+            188,
+            0,
+            138,
+            18,
+            34,
+            566,
+            10,
+            0,
+            0
+        ],
+        [
+            144,
+            105,
+            0,
+            658,
+            28,
+            63,
+            18,
+            6,
+            0,
+            0
+        ],
+        [
+            2,
+            33,
+            0,
+            1,
+            728,
+            193,
+            17,
+            0,
+            0,
+            0
+        ],
+        [
+            249,
+            75,
+            0,
+            215,
+            55,
+            299,
+            6,
+            4,
+            0,
+            0
+        ],
+        [
+            51,
+            75,
+            0,
+            9,
+            5,
+            48,
+            798,
+            0,
+            0,
+            0
+        ],
+        [
+            3,
+            80,
+            0,
+            2,
+            237,
+            120,
+            2,
+            600,
+            0,
+            0
+        ],
+        [
+            31,
+            155,
+            0,
+            611,
+            77,
+            90,
+            6,
+            5,
+            0,
+            0
+        ],
+        [
+            7,
+            18,
+            0,
+            14,
+            610,
+            286,
+            2,
+            55,
+            0,
+            0
+        ]
+    ],
+    "classification_report": {
+        "0": {
+            "precision": 0.636237897648686,
+            "recall": 0.9321175278622087,
+            "f1-score": 0.7562679819153308,
+            "support": 987.0
+        },
+        "1": {
+            "precision": 0.6025988088792636,
+            "recall": 0.9902135231316725,
+            "f1-score": 0.7492426792325816,
+            "support": 1124.0
+        },
+        "2": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 993.0
+        },
+        "3": {
+            "precision": 0.39590854392298436,
+            "recall": 0.6438356164383562,
+            "f1-score": 0.4903129657228018,
+            "support": 1022.0
+        },
+        "4": {
+            "precision": 0.4119977362761743,
+            "recall": 0.7474332648870636,
+            "f1-score": 0.5311929952572054,
+            "support": 974.0
+        },
+        "5": {
+            "precision": 0.2564322469982847,
+            "recall": 0.33111849390919157,
+            "f1-score": 0.2890285161913968,
+            "support": 903.0
+        },
+        "6": {
+            "precision": 0.5576519916142557,
+            "recall": 0.8093306288032455,
+            "f1-score": 0.6603227141083988,
+            "support": 986.0
+        },
+        "7": {
+            "precision": 0.8810572687224669,
+            "recall": 0.5747126436781609,
+            "f1-score": 0.6956521739130435,
+            "support": 1044.0
+        },
+        "8": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 975.0
+        },
+        "9": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 992.0
+        },
+        "accuracy": 0.5116,
+        "macro avg": {
+            "precision": 0.37418844940621154,
+            "recall": 0.5028761698709899,
+            "f1-score": 0.41720200263407586,
+            "support": 10000.0
+        },
+        "weighted avg": {
+            "precision": 0.3812419164499192,
+            "recall": 0.5116,
+            "f1-score": 0.4245398913754005,
+            "support": 10000.0
+        }
+    },
+    "cluster_details": [
+        {
+            "cluster_id": 0,
+            "cluster_size": 3558,
+            "mapped_digit": 7,
+            "purity": 0.890106801573918,
+            "digit_distribution": [
+                1,
+                4,
+                69,
+                27,
+                7,
+                10,
+                0,
+                3167,
+                20,
+                253
+            ]
+        },
+        {
+            "cluster_id": 1,
+            "cluster_size": 4599,
+            "mapped_digit": 1,
+            "purity": 0.6784083496412263,
+            "digit_distribution": [
+                1,
+                3120,
+                285,
+                459,
+                30,
+                70,
+                254,
+                134,
+                211,
+                35
+            ]
+        },
+        {
+            "cluster_id": 2,
+            "cluster_size": 3685,
+            "mapped_digit": 0,
+            "purity": 0.6293080054274084,
+            "digit_distribution": [
+                2319,
+                0,
+                37,
+                410,
+                7,
+                624,
+                112,
+                11,
+                125,
+                40
+            ]
+        },
+        {
+            "cluster_id": 3,
+            "cluster_size": 4421,
+            "mapped_digit": 1,
+            "purity": 0.5503279800950012,
+            "digit_distribution": [
+                6,
+                2433,
+                476,
+                113,
+                108,
+                295,
+                120,
+                248,
+                543,
+                79
+            ]
+        },
+        {
+            "cluster_id": 4,
+            "cluster_size": 3825,
+            "mapped_digit": 0,
+            "purity": 0.5963398692810458,
+            "digit_distribution": [
+                2281,
+                0,
+                162,
+                475,
+                4,
+                644,
+                136,
+                9,
+                101,
+                13
+            ]
+        },
+        {
+            "cluster_id": 5,
+            "cluster_size": 5183,
+            "mapped_digit": 4,
+            "purity": 0.35056916843526914,
+            "digit_distribution": [
+                23,
+                3,
+                56,
+                130,
+                1817,
+                209,
+                30,
+                974,
+                128,
+                1813
+            ]
+        },
+        {
+            "cluster_id": 6,
+            "cluster_size": 7488,
+            "mapped_digit": 6,
+            "purity": 0.5341880341880342,
+            "digit_distribution": [
+                117,
+                6,
+                3007,
+                64,
+                122,
+                75,
+                4000,
+                12,
+                71,
+                14
+            ]
+        },
+        {
+            "cluster_id": 7,
+            "cluster_size": 7901,
+            "mapped_digit": 3,
+            "purity": 0.39362106062523733,
+            "digit_distribution": [
+                99,
+                12,
+                632,
+                3110,
+                0,
+                1080,
+                41,
+                9,
+                2853,
+                65
+            ]
+        },
+        {
+            "cluster_id": 8,
+            "cluster_size": 3631,
+            "mapped_digit": 4,
+            "purity": 0.5072982649407877,
+            "digit_distribution": [
+                6,
+                0,
+                53,
+                13,
+                1842,
+                73,
+                3,
+                85,
+                328,
+                1228
+            ]
+        },
+        {
+            "cluster_id": 9,
+            "cluster_size": 5709,
+            "mapped_digit": 5,
+            "purity": 0.2518829917673848,
+            "digit_distribution": [
+                83,
+                40,
+                188,
+                308,
+                931,
+                1438,
+                236,
+                572,
+                496,
+                1417
+            ]
+        }
+    ],
+    "reused_model": false
+}

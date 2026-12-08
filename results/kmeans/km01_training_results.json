@@ -1,0 +1,15 @@
+{
+    "experiment": "KM-01",
+    "training_samples": 50000,
+    "features": 784,
+    "n_clusters": 10,
+    "initialization": "k-means++",
+    "n_init": 10,
+    "max_iter": 300,
+    "tolerance": 0.0001,
+    "random_seed": 42,
+    "training_time_seconds": 26.748525900000004,
+    "iterations": 55,
+    "inertia": 1962537.875,
+    "mapped_training_accuracy": 0.57766
+}

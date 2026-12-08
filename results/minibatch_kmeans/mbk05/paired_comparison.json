@@ -1,0 +1,42 @@
+[
+    {
+        "seed": 7,
+        "random_accuracy": 83.93,
+        "kmeans_plus_accuracy": 85.7,
+        "accuracy_difference_pp": 1.769999999999996,
+        "inertia_difference": 3681.625,
+        "plus_to_random_time_ratio": 0.35946963378982716
+    },
+    {
+        "seed": 21,
+        "random_accuracy": 84.05,
+        "kmeans_plus_accuracy": 84.1,
+        "accuracy_difference_pp": 0.04999999999999716,
+        "inertia_difference": -2441.0,
+        "plus_to_random_time_ratio": 2.087429862945791
+    },
+    {
+        "seed": 42,
+        "random_accuracy": 86.07000000000001,
+        "kmeans_plus_accuracy": 85.8,
+        "accuracy_difference_pp": -0.27000000000001023,
+        "inertia_difference": -5457.5625,
+        "plus_to_random_time_ratio": 0.8548084778115266
+    },
+    {
+        "seed": 84,
+        "random_accuracy": 83.56,
+        "kmeans_plus_accuracy": 84.11999999999999,
+        "accuracy_difference_pp": 0.5599999999999881,
+        "inertia_difference": -5779.0,
+        "plus_to_random_time_ratio": 1.5487379348098698
+    },
+    {
+        "seed": 123,
+        "random_accuracy": 83.98,
+        "kmeans_plus_accuracy": 84.06,
+        "accuracy_difference_pp": 0.0799999999999983,
+        "inertia_difference": -3450.75,
+        "plus_to_random_time_ratio": 1.5500996430592608
+    }
+]

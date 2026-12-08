@@ -1,0 +1,44 @@
+﻿# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# MNIST datasets
+data/raw/
+data/prepared/
+
+# Large feature arrays
+*.npy
+*.npz
+
+# Intermediate trained models
+*.joblib
+
+# Keep final trained models
+!final_kmeans.joblib
+!final_minibatch_kmeans.joblib
+
+# LaTeX temporary files
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# IDE settings
+.vscode/
+.idea/
+
+# Archives
+*.zip
+
+# Credentials
+.env
+.env.*
+!.env.example
+.secrets/
+
+# Operating system files
+.DS_Store
+Thumbs.db
